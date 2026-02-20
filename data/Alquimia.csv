@@ -1,0 +1,67 @@
+Nombre;Tiempo;Componentes;Precio
+Aliento de súcubo;10;Sol:1/Eter:2/Caelum:1;30
+Alucinógeno;1;Vitriolo:1/Rebis:1;47
+Amigo del Envenenador;10;Cinabrio:2/Vitriolo:1/Caelum:1;24
+Hierbas Anestesiantes;1;Azufre:1/Cinabrio:1;18
+Líquido Desinfectante;1;Azufre:1/Caelum:1;33
+Poción Lágrimas de Esposa;10;Azogue:1/Eter:2/Vitriolo:1;28
+Polvo Base;1;Cinabrio:1/Vitriolo:1;27
+Polvo Coagulante;1;Eter:1/Rebis:1;30
+Sales Aromáticas;10;Azufre:1/Rebis:1/Caelum:2;37
+Tinta Invisible;1;Azufre:1/Eter:1;22
+Tumba de Adda;1;Eter:2/Azogue:1/Cinabrio:1;27
+Adesivo Alquímico;10;Azufre:1/Azogue:1/Caelum:2/Vitriolo:1;52
+Cloroformo;15;Azufre:2/Cinabrio:2/Eter:1/Vitriolo:1;54
+Fuego Rápido;15;Azufre:2/Cinabrio:1/Eter:1/Vitriolo:1;67
+Solución Acida;15;Eter:1/Azufre:1/Cinabrio:1/Vitriolo:3;84
+Veneno Negro;10;Azufre:2/Eter:2/Rebis:1;67
+Elixir de Pántagran;15;Cinabrio:2/Eter:2/Caelum:1/Sol:1/Fulgur:1;100
+Fisstech;30;Rebis:3/Azogue:2/Vitriolo:2/Cinabrio:1;120
+Fuego de Zerrikania;15;Sol:2/Rebis:3/Fulgur:1/Vitriolo:1;97
+Furia de Bredan;30;Sol:3/Fulgur:3/Caelum:1/Cinabrio:1;142
+Lágrimas de Talgar;30;Azogue:3/Eter:2/Cinabrio:1/Vitriolo:2;118
+Poción Perfume;30;Azufre:2/Eter:1/Vitriolo:2/Cinabrio:1/Azogue:2;114
+Esteroides Anabolicos;30;Rebis:1/Caelum:1/Azufre:1/Azogue:2;330
+Rayo;15;Vitriolo:2/Cinabrio:2/Azogue:2;150
+Mangosta;15;Rebis:2/Eter:2/Fulgur:2;100
+Trotamundos;15;Rebis:2/Eter:1/Fulgur:1/Caelum:1;128
+Tempestad;15;Vitriolo:1/Eter:1/Azufre:1/Caelum:1/Azogue:1;104
+Ultima Esperanza;60;Sol:2/Vitriolo:1/Eter:2/Cinabrio:3;400
+Bosque de Maribor;30;Rebis:1/Cinabrio:1/Caelum:1/Sol:1;
+Búho Real;30;Vitriolo:1/Cinabrio:1/Azufre:1;
+Filtro de Petri;30;Rebis:1/Eter:1/Azufre:1;
+Gato;30;Eter:1/Cinabrio:1/Azogue:1;
+Golondrina;30;Vitriolo:1/Eter:1/Caelum:1;
+Luna Llena;30;Azufre:1/Azogue:2/Cinabrio:2;
+Miel Blanca;30;Vitriolo:1/Rebis:1/Eter:1;
+Orca;30;Vitriolo:2/Azufre:1/Fulgur:1;
+Oropéndola;30;Rebis:1/Cinabrio:1/Caelum:1;
+Sangre Negra;30;Vitriolo:3/Rebis:1/Eter:1;
+Trueno;30;Azufre:2/Azogue:2;
+Ventisca;30;Vitriolo:2/Rebis:2;
+Aceite para Bestias;15;Vitriolo:1/Eter:1;
+Aceite para Dracónidos;15;Azufre:2/Azogue:2;
+Aceite para Elementa;15;Rebis:1/Azogue:1/Azufre:1/Cinabrio:1;
+Aceite para Espectros;15;Rebis:1/Azogue:1/Eter:1/Fulgur:1;
+Aceite para Hibridos;15;Rebis:1/Sol:1/Azufre:1/Fulgur:1;
+Aceite para Insectoides;15;Azogue:1/Rebis:1;
+Aceite para Malditos;15;Cinabrio:1/Eter:1/Azogue:1/Vitriolo:1;
+Aceite para Necrófagos;15;Azogue:1/Sol:1/Vitriolo:1/Azufre:1;
+Aceite para Ogroides;15;Rebis:1/Azufre:1/Caelum:1;
+Aceite para Relictos;15;Azufre:1/Cinabrio:1/Fulgur:1/Eter:1;
+Aceite para Vampiros;15;Eter:1/Sol:2/Fulgur:1;
+Veneno del Ahorcado;15;Caelum:1/Sol:1/Vitriolo:1/Azufre:1;
+Extracto de Aracha;30;Cinabrio:1/Eter:1/Rebis:1/Vitriolo:1;
+Extracto de Bruja Sepulcral;30;Eter:1/Azufre:1/Vitriolo:1/Caelum:1;
+Extracto de Dama del Mediodia;30;Sol:2/Vitriolo:1/Azufre:1/Eter:1;
+Extracto de Demonibestia;30;Eter:2/Vitriolo:1/Cinabrio:1/Fulgur:1;
+Extracto de Grifo;30;Azufre:1/Cinabrio:1/Fulgur:1/Eter:1;
+Extracto de Hombre Lobo;30;Rebis:1/Sol:1/Azogue:2/Fulgur:1;
+Extracto de katakan;30;Cinabrio:1/Sol:1/Fulgur:1/Caelum:1;
+Extracto de Nekker;30;Rebis:1/Azufre:1/Azogue:1;
+Extracto de Trol;30;Caelum:1/Azufre:2/Vitriolo:1/Cinabrio:1;
+Extracto de Wyverno;30;Rebis:2/Vitriolo:1/Eter:1/Fulgur:1;
+Decocción de Berserker;30;Rebis:3/Sol:1/Caelum:2/Fulgur:1/Azufre:1;157
+Celestina;15;Azogue:2/Eter:2/Cinabrio:1;93
+Solución de Cadaverina;15;Cinabrio:4/Fulgur:1/Rebis:1;114
+Unguento de Verano;1;Azufre:1/Eter:1;33

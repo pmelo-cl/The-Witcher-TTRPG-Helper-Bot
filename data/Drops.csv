@@ -1,0 +1,402 @@
+﻿nombre                        ; localizacion              ; cantidad; peso; precio; sustancia
+Caparazón de gallortiz        ; Gallortiz                 ; 2d6     ; 2   ;     75; Azogue
+Cola de dragón                ; Verdadero dragon          ; 2d10    ; 4   ;    310; Azogue
+Cortinarius                   ; Bosque                    ; 1d6     ; 0,1 ;     18; Azogue
+Cuernos de mantícora          ; Mantícora                 ; 1d6/3   ; 1   ;    120; Azogue
+Esencia Acuática              ; Elemental de hielo        ; 2d6     ; 0,1 ;     46; Azogue
+Esencia Acuática              ; Sirena                    ; 1d6     ; 0,1 ;     46; Azogue
+Esencia Acuática              ; Sumergido                 ; 1d6/2   ; 0,1 ;     46; Azogue
+Esencia cristalizada          ; Ciclope                   ; 1d6/2   ; 0,1 ;    292; Azogue
+Esencia cristalizada          ; Doncella de la peste      ; 1d6/2   ; 0,1 ;    292; Azogue
+Esencia cristalizada          ; Hym                       ; 1d6/2   ; 0,1 ;    292; Azogue
+Esencia cristalizada          ; Leshen                    ; 1d6/2   ; 0,1 ;    292; Azogue
+Esencia cristalizada          ; Wendigo                   ; 1d6/2   ; 0,1 ;    292; Azogue
+Garra de Nekker               ; Nekker                    ; 1d2     ; 0,5 ;     40; Azogue
+Higado de Trol                ; Trol                      ; 1d2/2   ; 1   ;     87; Azogue
+Higado de Trol                ; Trol de roca              ; 1d2/2   ; 1   ;     87; Azogue
+Hueso de leshen               ; Leshen                    ; 2d6     ; 1   ;     92; Azogue
+Huesos de malogrado           ; Malogrado                 ; 1d6     ; 0,1 ;     55; Azogue
+Muérdago                      ; Bosque                    ; 1d6     ; 0,1 ;      8; Azogue
+Muérdago                      ; Campo                     ; 1d6     ; 0,1 ;      8; Azogue
+Piel de barbegazi             ; Barbegazi                 ; 1d6     ; 0,1 ;     21; Azogue
+Calavera de Mari Lwyd         ; Mary Lwyd                 ; 1d2/2   ; 2   ;    200; Azogue
+Polvo infundido               ; Aparición                 ; 1d6/2   ; 0,1 ;    146; Azogue
+Polvo infundido               ; Barghest                  ; 1d6/2   ; 0,1 ;    146; Azogue
+Polvo infundido               ; Boira                     ; 1d6/2   ; 0,1 ;    146; Azogue
+Polvo infundido               ; Dama del mediodía         ; 1d6     ; 0,1 ;    146; Azogue
+Polvo infundido               ; Espanto                   ; 1d6     ; 0,1 ;    146; Azogue
+Polvo infundido               ; Fenix                     ; 1d6     ; 0,1 ;    146; Azogue
+Polvo infundido               ; Gólem                     ; 1d6     ; 0,1 ;    146; Azogue
+Polvo infundido               ; Grifo                     ; 1d6/2   ; 0,1 ;    146; Azogue
+Polvo infundido               ; Súcubo                    ; 2d6     ; 0,1 ;    146; Azogue
+Polvo infundido               ; Bes                       ; 2d10    ; 0,1 ;    146; Azogue
+Polvo infundido               ; Casglydd                  ; 1d10    ; 0,1 ;    146; Azogue
+Saliva de hombre lobo         ; Hombre lobo               ; 1d6     ; 0,1 ;     60; Azogue
+Agua Ducal                    ; Bajo tierra               ; 1d10    ; 0,1 ;     20; Azufre
+Agua Ducal                    ; Montaña                   ; 1d10    ; 0,1 ;     20; Azufre
+Azufre                        ; Bajo tierra               ; 1d10    ; 0,1 ;     14; Azufre
+Azufre                        ; Montaña                   ; 1d10    ; 0,1 ;     14; Azufre
+Cicuta Menor                  ; Campo                     ; 2d6     ; 0,1 ;      2; Azufre
+Estómago de mantícora         ; Mantícora                 ; 1d2/2   ; 2   ;    189; Azufre
+Hojas de Balisa               ; Campo                     ; 1d10    ; 0,1 ;      8; Azufre
+Huevos de arpía               ; Nido de arpía             ; 1d6/2   ; 0,5 ;     50; Azufre
+Linfa de abominación          ; Garkain                   ; 1d6/3   ; 0,1 ;    152; Azufre
+Linfa de abominación          ; Lamia                     ; 1d6/3   ; 0,1 ;    152; Azufre
+Linfa de abominación          ; Vampiro superior          ; 1d6/2   ; 0,1 ;    152; Azufre
+Madreselva                    ; Campo                     ; 1d10    ; 0,1 ;     21; Azufre
+Medula de Ghul                ; Ghul                      ; 1d6/2   ; 0,5 ;     80; Azufre
+Optima Mater                  ; Bajo tierra               ; 1d6/2   ; 0,1 ;    100; Azufre
+Optima Mater                  ; Montaña                   ; 1d6/2   ; 0,1 ;    100; Azufre
+Pelo de llamador              ; Llamador                  ; 2d6     ; 0,1 ;     33; Azufre
+Piedra elemental              ; Elemental de fuego        ; 1d2/2   ; 0,5 ;    134; Azufre
+Piedra elemental              ; Elemental de hielo        ; 1d2/2   ; 0,5 ;    134; Azufre
+Piedra elemental              ; Elemental de tierra       ; 1d2/2   ; 0,5 ;    134; Azufre
+Saliva de garkain             ; Garkain                   ; 1d6     ; 0,1 ;     70; Azufre
+Zarcillos de arquespor        ; Arquespor                 ; 1d6     ; 0,5 ;     44; Azufre
+Brionia                       ; Ciudad                    ; 1d10    ; 0,1 ;      8; Caelum
+Brionia                       ; Montaña                   ; 1d10    ; 0,1 ;      8; Caelum
+Cerebro de malogrado          ; Malogrado                 ; 1d2/2   ; 0,1 ;    164; Caelum
+Cuernos de súcubo             ; Súcubo                    ; 1d6/3   ; 0,5 ;     87; Caelum
+Dientes de Vampiro            ; Katakan                   ; 1d6/2   ; 0,1 ;    150; Caelum
+Extracto Venenoso             ; Aracha                    ; 1d6     ; 0,1 ;     38; Caelum
+Extracto Venenoso             ; Bruja sepulcral           ; 1d6     ; 0,1 ;     38; Caelum
+Extracto Venenoso             ; Endriago                  ; 1d6/2   ; 0,1 ;     38; Caelum
+Extracto Venenoso             ; Eslizón                   ; 2d6     ; 0,1 ;     38; Caelum
+Extracto Venenoso             ; Gallortiz                 ; 1d6     ; 0,1 ;     38; Caelum
+Extracto Venenoso             ; Ghul                      ; 1d6/2   ; 0,1 ;     38; Caelum
+Extracto Venenoso             ; Wyvern                    ; 1d10    ; 0,1 ;     38; Caelum
+Garras de arpía               ; Arpía                     ; 1d6/3   ; 0,1 ;     40; Caelum
+Garras de Eslizón             ; Eslizón                   ; 1d6     ; 0,5 ;     69; Caelum
+Heces de Demonibestia         ; Demonibestia              ; 1d6     ; 1   ;    106; Caelum
+Heces de Demonibestia         ; TerritoRío de Demonibestia; 1d6/2   ; 1   ;    106; Caelum
+Higado de demonio podrido     ; Demonio podrido           ; 1d2/2   ; 0,5 ;     42; Caelum
+Lengua de Bruja Sepulcral     ; Bruja sepulcral           ; 1d2/2   ; 0,5 ;     80; Caelum
+Lengua de Sumergido           ; Sumergido                 ; 1d2/2   ; 0,5 ;     86; Caelum
+Moho Verde                    ; Cueva                     ; 1d10    ; 0,1 ;      8; Caelum
+Pelo de shaelmar              ; Shaelmar                  ; 1d6     ; 0,1 ;    100; Caelum
+Secreción de ciempiés gigante ; Ciempiés gigante          ; 2d6     ; 0,1 ;     40; Caelum
+Veneno de Aracha              ; Aracha                    ; 1d6     ; 0,5 ;     76; Caelum
+Acónito                       ; Bosque                    ; 1d6     ; 0,1 ;      9; Cinabrio
+Acónito                       ; Campo                     ; 1d6     ; 0,1 ;      9; Cinabrio
+Acónito                       ; Montaña                   ; 1d6     ; 0,1 ;      9; Cinabrio
+Corazón de súcubo             ; Súcubo                    ; 1d2/2   ; 0,5 ;     87; Cinabrio
+Dientes de llamador           ; Llamador                  ; 1d6/2   ; 0,1 ;     46; Cinabrio
+Escama quitinosa              ; Barbegazi                 ; 1d6     ; 5   ;    106; Cinabrio
+Escama quitinosa              ; Espanto                   ; 3d6     ; 5   ;    106; Cinabrio
+Escama quitinosa              ; Shaelmaars                ; 2d6     ; 5   ;    106; Cinabrio
+Esencia de barghest           ; Barghest                  ; 1d6     ; 0,1 ;     36; Cinabrio
+Estomago de gallortiz         ; Gallortiz                 ; 1d2/2   ; 1   ;     92; Cinabrio
+Fibra de leshen               ; Leshen                    ; 2d6     ; 0,1 ;    106; Cinabrio
+Fósforo                       ; Bajo tierra               ; 1d6     ; 0,5 ;     20; Cinabrio
+Fósforo                       ; Boira                     ; 2d6     ; 0,5 ;     20; Cinabrio
+Fósforo                       ; Montaña                   ; 1d6     ; 0,5 ;     20; Cinabrio
+Huevo de grifo                ; Grifo                     ; 1d6/2   ; 1   ;    150; Cinabrio
+Huevo de grifo                ; Nido de grifo             ; 1d6     ; 1   ;    150; Cinabrio
+Ojo de cíclope                ; Ciclope                   ; 1d2/2   ; 1   ;    159; Cinabrio
+Plumas de arpía               ; Arpía                     ; 1d6     ; 0,1 ;     28; Cinabrio
+Plumas de Grifo               ; Grifo                     ; 1d10    ; 0,1 ;    148; Cinabrio
+Quitina de Aracha             ; Aracha                    ; 1d6     ; 5   ;    106; Cinabrio
+Raíz de bardana               ; Bosque                    ; 1d6     ; 0,1 ;     32; Cinabrio
+Raíz de bardana               ; Campo                     ; 1d6     ; 0,1 ;     32; Cinabrio
+Raíz de Mandrágora            ; Bosque                    ; 1d6/2   ; 0,1 ;     65; Cinabrio
+Raíz de Mandrágora            ; Campo                     ; 1d6/2   ; 0,1 ;     65; Cinabrio
+Saliva de Endriago            ; Endriago                  ; 1d6/2   ; 0,1 ;     38; Cinabrio
+Veneno de Bohun Upas          ; Mantícora                 ; 1d6     ; 0,1 ;    200; Cinabrio
+Corazón de wendigo            ; Wendigo                   ; 1d2/2   ; 1   ;    167; Éter
+Esclerodermo                  ; Bosque                    ; 2d6     ; 0,1 ;      5; Éter
+Esclerodermo                  ; Cueva                     ; 2d6     ; 0,1 ;      5; Éter
+Esencia de Aparición          ; Aparición                 ; 1d6/2   ; 0,1 ;     95; Éter
+Esencia de Aparición          ; Dama del mediodía         ; 1d6     ; 0,1 ;     95; Éter
+Esencia de Aparición          ; Doncella de la peste      ; 2d6     ; 0,1 ;     95; Éter
+Esencia de Aparición          ; Hym                       ; 2d6     ; 0,1 ;     95; Éter
+Esencia de boira              ; Boira                     ; 1d6     ; 0,1 ;     43; Éter
+Estomago de Plumard           ; Plumard                   ; 1d6/2   ; 0,1 ;     30; Éter
+Fruta de Caña Bereber         ; Montaña                   ; 1d10    ; 0,1 ;      9; Éter
+Fruta de Caña Bereber         ; Pantano                   ; 1d10    ; 0,1 ;      9; Éter
+Huesos de cíclope             ; Ciclope                   ; 3d6     ; 4   ;     87; Éter
+Lengua de trol                ; Trol                      ; 1d2/2   ; 0,1 ;     66; Éter
+Ojos de criaño                ; Criaño                    ; 1d6/3   ; 0,1 ;     55; Éter
+Perla                         ; Costa                     ; 1d6/3   ; 0,1 ;    100; Éter
+Perla                         ; Lecho oceánico            ; 1d6/3   ; 0,1 ;    100; Éter
+Pétalos de Eléboro            ; Bosque                    ; 1d6     ; 0,1 ;     19; Éter
+Pétalos de Ginatia            ; Campo                     ; 1d6     ; 0,1 ;     17; Éter
+Plumas de cola de gallortiz   ; Gallortiz                 ; 1d6     ; 0,1 ;    135; Éter
+Raíz de Malagueta             ; Campo                     ; 1d6     ; 0,1 ;     18; Éter
+Sales naezanianas             ; Lamia                     ; 1d6/2   ; 0,1 ;    146; Éter
+Sales naezanianas             ; Vampiro superior          ; 1d10    ; 0,1 ;    146; Éter
+Solución de Azogue            ; Bajo tierra               ; 1d6/2   ; 0,1 ;     77; Éter
+Solución de Azogue            ; Montaña                   ; 1d6/2   ; 0,1 ;     77; Éter
+Cerebro de bullvore           ; Bullvore                  ; 1d2/2   ; 1   ;    150; Fulgur
+Colmillos de vampiro superior ; Vampiro superior          ; 1d6/3   ; 0,1 ;    250; Fulgur
+Corazón de Gólem              ; Gólem                     ; 1d2/2   ; 1   ;    167; Fulgur
+Dientes de dragón             ; Verdadero dragon          ; 4d10    ; 1   ;    192; Fulgur
+Embrión de Endriago           ; Endriago                  ; 1d4/4   ; 1,5 ;     55; Fulgur
+Escamas de eslizon            ; Eslizón                   ; 2d6     ; 3   ;     82; Fulgur
+Esencia de muerte             ; Lamia                     ; 2d6     ; 0,1 ;     38; Fulgur
+Esencia de muerte             ; Vampiro superior          ; 3d10    ; 0,1 ;     38; Fulgur
+Esencia de muerte             ; Wendigo                   ; 2d6     ; 0,1 ;     38; Fulgur
+Esencia de muerte             ; Bes                       ; 2d6     ; 0,1 ;     38; Fulgur
+Garras de espanto             ; Espanto                   ; 1d6/3   ; 5   ;    205; Fulgur
+Huevo de Wyverno              ; Wyvern                    ; 1d6/2   ; 2   ;    150; Fulgur
+Cuerno de Bes                 ; Bes                       ; 1d6/3   ; 1   ;    166; Fulgur
+Lengua de cíclope             ; Ciclope                   ; 1d2/2   ; 1   ;     90; Fulgur
+Ojos de Aracha                ; Aracha                    ; 1d6/2   ; 0,5 ;     95; Fulgur
+Oreja de Bruja Sepulcral      ; Bruja sepulcral           ; 1d2/2   ; 0,1 ;    134; Fulgur
+Oreja de malogrado            ; Malogrado                 ; 1d6/3   ; 0,1 ;    100; Fulgur
+Pelo de wendigo               ; Wendigo                   ; 1d6     ; 0,1 ;     76; Fulgur
+Plumas de Fenix               ; Fenix                     ; 1d6     ; 0,1 ;    176; Fulgur
+Polvo de Espectro             ; Aparición                 ; 1d6/2   ; 0,1 ;     30; Fulgur
+Polvo de Espectro             ; Dama del mediodía         ; 1d6     ; 0,1 ;     30; Fulgur
+Polvo de Espectro             ; Doncella de la peste      ; 1d6     ; 0,1 ;     30; Fulgur
+Polvo de Espectro             ; Hym                       ; 1d6     ; 0,1 ;     30; Fulgur
+Polvo de Espectro             ; Bes                       ; 1d6     ; 0,1 ;     30; Fulgur
+Sebo de Perro                 ; Lobo                      ; 1d6     ; 0,1 ;     10; Fulgur
+Sebo de Perro                 ; Perro                     ; 1d6/2   ; 0,1 ;     10; Fulgur
+Siempreviva                   ; Bajo tierra               ; 1d6/2   ; 0,1 ;     75; Fulgur
+Celidonia                     ; Bosque                    ; 1d10    ; 0,1 ;      8; rebis
+Celidonia                     ; Campo                     ; 1d10    ; 0,1 ;      8; rebis
+Cerebro de cíclope            ; Ciclope                   ; 1d2/2   ; 2   ;    150; rebis
+Colmillo Monstruoso           ; Bruja sepulcral           ; 1d6/2   ; 0,1 ;     90; rebis
+Corazón de Nekker             ; Nekker                    ; 1d2/2   ; 0,5 ;     30; rebis
+Dedos del pie del llamador    ; Llamador                  ; 1d6     ; 0,1 ;     62; rebis
+Dientes de boira              ; Boira                     ; 1d6/2   ; 0,1 ;     40; rebis
+Fibra de Han                  ; Campo                     ; 1d6     ; 0,1 ;     17; rebis
+Fragmentos Lunares            ; Bajo tierra               ; 1d6/2   ; 0,1 ;     91; rebis
+Fragmentos Lunares            ; Montaña                   ; 1d6/2   ; 0,1 ;     91; rebis
+Garra de oso                  ; Oso                       ; 1d6     ; 0,5 ;     90; rebis
+Grasa de oso                  ; Oso                       ; 1d6     ; 0,1 ;     90; rebis
+Membrana de ala               ; Garkain                   ; 1d6/3   ; 0,5 ;     36; rebis
+Membrana de ala               ; Plumard                   ; 1d6/3   ; 0,5 ;     36; rebis
+Piedra de Vino                ; Bodega                    ; 1d6/2   ; 0,5 ;     88; rebis
+Polvo de shaelmar             ; Shaelmar                  ; 1d6     ; 0,1 ;     79; rebis
+Sangre de bullvore            ; Bullvore                  ; 2d6     ; 0,1 ;     85; rebis
+Sangre de demonio podrido     ; Demonio podrido           ; 1d6/2   ; 0,1 ;     30; rebis
+Sangre de dragón              ; Verdadero dragon          ; 5d10    ; 1   ;    250; rebis
+Sesos de Sumergido            ; Sumergido                 ; 1d2/2   ; 1   ;     80; rebis
+Ceniza de fenix               ; Fenix                     ; 2d6     ; 0,1 ;     94; sol
+Cuerdas Vocales de Sirena     ; Sirena                    ; 1d2/2   ; 0,1 ;     65; sol
+Esencia de fuego              ; Elemental de fuego        ; 2d6     ; 0,1 ;     46; sol
+Esencia de fuego              ; Fenix                     ; 2d6     ; 0,1 ;     46; sol
+Esencia de Luz                ; Dama del mediodía         ; 1d6/2   ; 0,1 ;     43; sol
+Hojas de Aloe de Lobo         ; Montañas Azules           ; 1d6     ; 0,1 ;     39; sol
+Lágrimas de dragón            ; Verdadero dragon          ; 2d10    ; 0,1 ;    276; sol
+Membrana de ala de manticora  ; Mantícora                 ; 2d6     ; 2   ;    145; sol
+Ojo de Demonibestia           ; Demonibestia              ; 1d6/2   ; 0,5 ;    149; sol
+Ojos de espanto               ; Espanto                   ; 1d6/2   ; 0,1 ;    192; sol
+Ojos de Wyverno               ; Wyvern                    ; 1d4/2   ; 0,1 ;     75; sol
+Saliva de Vampiro             ; Katakan                   ; 1d6     ; 0,5 ;    155; sol
+Verbena                       ; Campo                     ; 1d6     ; 0,1 ;     18; sol
+Calcium Equum                 ; Bajo tierra               ; 1d10    ; 0,1 ;     12; vitriolo
+Calcium Equum                 ; Montaña                   ; 1d10    ; 0,1 ;     12; vitriolo
+Cebada                        ; Campo                     ; 1d10    ; 0,1 ;      9; vitriolo
+Colmillos de jabalí           ; Jabalí                    ; 1d6/3   ; 0,1 ;     82; vitriolo
+Colmillos de mantícora        ; Mantícora                 ; 1d6/2   ; 0,1 ;    132; vitriolo
+Cuerdas vocales de eslizón    ; Eslizón                   ; 1d6/2   ; 0,1 ;     99; vitriolo
+Dientes de Nekker             ; Nekker                    ; 1d6/2   ; 0,1 ;     30; vitriolo
+Fruta de Balissa              ; Campo                     ; 1d10    ; 0,1 ;      8; vitriolo
+Garra de Ghul                 ; Ghul                      ; 1d4/2   ; 1   ;     60; vitriolo
+Jugo de arquespor             ; Arquespor                 ; 1d6/2   ; 0,1 ;     38; vitriolo
+Mandíbulas de cienpiés gigante; Ciempiés gigante          ; 1d6/3   ; 0,5 ;     48; vitriolo
+Ojo de Cuervo                 ; Bosque                    ; 1d6     ; 0,1 ;     17; vitriolo
+Ojo de Cuervo                 ; Campo                     ; 1d6     ; 0,1 ;     17; vitriolo
+Ojos de bullvore              ; Bullvore                  ; 1d6/3   ; 0,5 ;     87; vitriolo
+Pétalos de Arrayán Blanco     ; Campo                     ; 1d10    ; 0,1 ;      8; vitriolo
+Piel de Trol                  ; Trol                      ; 1d6     ; 4,5 ;    147; vitriolo
+Piel de Trol                  ; Trol de roca              ; 1d6     ; 4,5 ;    147; vitriolo
+Resina de leshen              ; Leshen                    ; 1d6     ; 0,1 ;    140; vitriolo
+Sangre de Lamia               ; Lamia                     ; 1d6     ; 0,1 ;     97; vitriolo
+Sangre de Malogrado           ; Malogrado                 ; 1d6     ; 0,1 ;     66; vitriolo
+Setas Sewant                  ; Cueva                     ; 1d6     ; 0,1 ;     17; vitriolo
+Aceite de Cometa              ; Costa                     ; 1d6     ; 0,1 ;     45; 
+Aceite de Cometa              ; Río                       ; 1d6     ; 0,1 ;     45; 
+Aceite Oscurecedor            ; Bosque                    ; 1d6     ; 0,1 ;     24; 
+Acido para Grabar             ; Cueva                     ; 1d10    ; 0,1 ;      2; 
+Acido para Grabar             ; Montaña                   ; 1d10    ; 0,1 ;      2; 
+Algodón                       ; Campo                     ; 1d10    ; 0,1 ;      1; 
+Algodón                       ; Plantación                ; 1d10    ; 0,1 ;      1; 
+Aliento de súcubo             ; Mago                      ; 1d2/2   ; 0,1 ;     20; 
+Arcilla de Río                ; Costa                     ; 1d6     ; 1,5 ;      5; 
+Arcilla de Río                ; Río                       ; 1d6     ; 1,5 ;      5; 
+Carbón                        ; Bajo tierra               ; 1d10    ; 0,1 ;      1; 
+Carbón                        ; Fuego                     ; 1d10    ; 0,1 ;      1; 
+Carbón                        ; Montaña                   ; 1d10    ; 0,1 ;      1; 
+Carne cruda                   ; Jabalí                    ; 1d6     ;     ;       ; 
+Carne cruda                   ; Oso                       ; 3d6     ;     ;       ; 
+Carne cruda                   ; Pantera                   ; 1d6     ;     ;       ; 
+Cenizas                       ; Fuego                     ; 1d10    ; 0,1 ;      1; 
+Cenizas                       ; Objeto quemado            ; 1d10    ; 0,1 ;      1; 
+Cenizas                       ; Bes                       ; 2d10    ; 0,1 ;      1; 
+Cera                          ; Bosque                    ; 1d6     ; 0,1 ;      2; 
+Cera                          ; Campo                     ; 1d6     ; 0,1 ;      2; 
+Cera de Ogro                  ; Cueva                     ; 1d10    ; 0,1 ;     10; 
+Coronas                       ; Arquero scoiatael         ; 1d10    ;     ;       ; 
+Coronas                       ; Bandido                   ; 3d10    ;     ;       ; 
+Coronas                       ; Mago                      ; 5d10    ;     ;       ; 
+Cria o huevo de fenix         ; Fenix                     ; 1       ;     ;       ; 
+Cuero                         ; Trol                      ; 1d6     ; 2   ;     28; 
+Desgarradoras elficas         ; Arquero scoiatael         ; 10      ; 0,1 ;     50; 
+Dientes de vampiro            ; Lamia                     ; 1d6/2   ;     ;       ; 
+Equipo de alquimia            ; Mago                      ; 1d2/2   ; 3   ;     80; 
+Escamas de dracónido          ; Wyverno                   ; 1d10    ; 5   ;     30; 
+Flechas x3                    ; Arquero scoiatael         ; 3       ; 0,5 ;     10; 
+Gambesón aedirniano           ; Arquero scoiatael         ; 1d2/2   ; 1,5 ;    175; 
+Gambesón aedirniano           ; Bandido                   ; 1d2/2   ; 1,5 ;    175; 
+Gema                          ; Bajo tierra               ; 1d6/2   ; 0,1 ;    100; 
+Gema                          ; Elemental de fuego        ; 1d6/2   ; 0,1 ;    100; 
+Gema                          ; Elemental de tierra       ; 1d6/2   ; 0,1 ;    100; 
+Gema                          ; Montaña                   ; 1d6/2   ; 0,1 ;    100; 
+Gema                          ; Elemental de hielo        ; 1d6/2   ; 0,1 ;    100; 
+Glifo de magia (Yrden)        ; Doncella de la peste      ; 1d2/2   ; 0,5 ;    575; 
+Gorro con Forro               ; Arquero scoiatael         ; 1d2/2   ; 1   ;    175; 
+Gorro con Forro               ; Bandido                   ; 1d2/2   ; 1   ;    175; 
+Grasa Lubricante              ; Bosque                    ; 1d10    ; 0,1 ;      8; 
+Grasa Lubricante              ; Campo                     ; 1d10    ; 0,1 ;      8; 
+Hierbas para Curtir           ; Bosque                    ; 1d10    ; 0,1 ;      3; 
+Hierbas para Curtir           ; Campo                     ; 1d10    ; 0,1 ;      3; 
+Hierro                        ; Bajo tierra               ; 1d6     ; 1,5 ;     30; 
+Hierro                        ; Montaña                   ; 1d6     ; 1,5 ;     30; 
+Hierro Oscuro                 ; Bajo tierra               ; 1d6     ; 1,5 ;     52; 
+Hierro Oscuro                 ; Montaña                   ; 1d6     ; 1,5 ;     52; 
+Hilo                          ; Bullvore                  ; 2d6     ; 0,1 ;      3; 
+Hilo                          ; Trol                      ; 2d6     ; 0,1 ;      3; 
+Huesos de bestia              ; Lobo                      ; 1d6     ; 4   ;      8; 
+Huesos de bestia              ; Oso                       ; 2d6     ; 4   ;      8; 
+Huesos de bestia              ; Pantera                   ; 1d6     ; 4   ;      8; 
+Huesos de bestia              ; Bes                       ; 1d10    ; 4   ;      8; 
+Lino                          ; Bullvore                  ; 1d6/2   ; 0,1 ;      9; 
+Madera                        ; Bosque                    ; 2d6     ; 1   ;      3; 
+Meteorito                     ; Elemental de tierra       ; 2d6     ; 1   ;     98; 
+Mineral Brillante             ; Bajo tierra               ; 1d6/2   ; 1   ;     80; 
+Mineral Brillante             ; Montaña                   ; 1d6/2   ; 1   ;     80; 
+Objetos cotidianos            ; Arquero scoiatael         ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Bandido                   ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Criaño                    ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Hombre lobo               ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Lamia                     ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Mago                      ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Nido de arpía             ; 1d6/2   ;     ;       ; 
+Objetos cotidianos            ; Sirena                    ; 1d6/3   ;     ;       ; 
+Objetos cotidianos            ; Súcubo                    ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Trol                      ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Trol de roca              ; 1d6     ;     ;       ; 
+Objetos cotidianos            ; Katakan                   ; 1d6     ;     ;       ; 
+Objetos Extraños              ; Criaño                    ; 1d6     ;     ;       ; 
+Objetos Extraños              ; Mago                      ; 1d6/2   ;     ;       ; 
+Oro                           ; Bajo tierra               ; 1d6/2   ; 1   ;     85; 
+Oro                           ; Montaña                   ; 1d6/2   ; 1   ;     85; 
+Pantalón acolchado            ; Arquero scoiatael         ; 1d2/2   ; 1   ;     75; 
+Pantalón acolchado            ; Bandido                   ; 1d2/2   ; 1   ;     75; 
+Piedra                        ; Shaelmar                  ; 1d6     ; 2   ;      4; 
+Piedra                        ; Trol de roca              ; 2d10    ; 2   ;      4; 
+Piedra de Afilar              ; Cueva                     ; 1d6     ; 0,1 ;     32; 
+Piedra de Afilar              ; Montaña                   ; 1d6     ; 0,1 ;     32; 
+Piel de jabalí                ; Jabalí                    ; 1d6/3   ; 2   ;     10; 
+Piel de lobo                  ; Hombre lobo               ; 1d2/2   ; 3   ;     14; 
+Piel de lobo                  ; Lobo                      ; 1d2/2   ; 3   ;     14; 
+Piel de oso                   ; Oso                       ; 1d6/2   ; 6   ;     30; 
+Piel de pantera               ; Pantera                   ; 1d6/3   ; 3   ;     38; 
+Plata                         ; Bajo tierra               ; 1d6/2   ; 1   ;     72; 
+Plata                         ; Montaña                   ; 1d6/2   ; 1   ;     72; 
+Plumas                        ; Pájaros                   ; 1d6/2   ; 0,1 ;      4; 
+Polvo de esmeralda            ; Hym                       ; 1d6/2   ;     ;       ; 
+Polvo de Zerrikania           ; Bajo tierra               ; 1d6/2   ; 0,1 ;     30; 
+Polvo de Zerrikania           ; Montaña                   ; 1d6/2   ; 0,1 ;     30; 
+Quintaesencia                 ; Demonibestia              ; 1d10    ; 0,1 ;     82; 
+Quintaesencia                 ; Espanto                   ; 1d6     ; 0,1 ;     82; 
+Quintaesencia                 ; Fenix                     ; 1d6     ; 0,1 ;     82; 
+Quintaesencia                 ; Mago                      ; 1d6/2   ; 0,1 ;     82; 
+Resina                        ; Bosque                    ; 1d6     ; 0,1 ;      2; 
+Runa al azar                  ; Bruja sepulcral           ; 1d2/2   ;     ;       ; 
+Runa al azar                  ; Golem                     ; 1d6/2   ;     ;       ; 
+Runa al azar                  ; Katakan                   ; 1d2/2   ;     ;       ; 
+Runa Chernobog                ; Elemental de tierra       ; 1d2/2   ; 0,5 ;    575; 
+Runa Dazhbog                  ; Elemental de fuego        ; 1d2/2   ; 0,5 ;    600; 
+Runa Dazhbog                  ; Bes                       ; 1d2/2   ; 0,5 ;    600; 
+Runa Veles                    ; Hym                       ; 1d2/2   ; 0,5 ;    600; 
+Runa Zoria                    ; Elemental de hielo        ; 1d2/2   ; 0,5 ;    550; 
+Saetas x10                    ; Bandido                   ; 2       ; 0,5 ;     10; 
+Aceite                        ; Comprado                  ;         ; 0,1 ;      3; 
+Algodón                       ; Campo                     ; 1d10    ; 0,1 ;      1; 
+Algodón                       ; Plantación                ; 1d10    ; 0,1 ;      1; 
+Carbón                        ; Montaña                   ; 1d10    ; 0,1 ;      1; 
+Carbón                        ; Fuego                     ; 1d10    ; 0,1 ;      1; 
+Carbón                        ; Bajo tierra               ; 1d10    ; 0,1 ;      1; 
+Cenizas                       ; Fuego                     ; 1d10    ; 0,1 ;      1; 
+Cenizas                       ; Objeto quemado            ; 1d10    ; 0,1 ;      1; 
+Cera                          ; Bosque                    ; 1d6     ; 0,1 ;      2; 
+Cera                          ; Campo                     ; 1d6     ; 0,1 ;      2; 
+Hilo                          ; Comprado                  ;         ; 0,1 ;      3; 
+Lino                          ; Comprado                  ;         ; 0,1 ;      9; 
+Lino de Doble Trenzado        ; Comprado                  ;         ; 0,1 ;     22; 
+Madera                        ; Bosque                    ; 2d6     ; 1   ;      3; 
+Madera endurecida             ; Comprado                  ;         ; 1   ;     16; 
+Resina                        ; Bosque                    ; 1d6     ; 0,1 ;      2; 
+Seda                          ; Comprado                  ;         ; 0,1 ;     50; 
+Vidrio                        ; Comprado                  ;         ; 0,5 ;      5; 
+Cuero                         ; Comprado                  ;         ; 2   ;     28; 
+Cuero de Dracónido            ; Comprado                  ;         ; 5   ;     58; 
+Cuero Endurecido              ; Comprado                  ;         ; 3   ;     48; 
+Cuero Lyrio                   ; Comprado                  ;         ; 2   ;     60; 
+Escamas de Dracónido          ; Wyvern                    ; 1d6     ; 5   ;     30; 
+Piel de Lobo                  ; Lobo                      ; 1d6/2   ; 3   ;     14; 
+Piel de Vaca                  ; Comprado                  ;         ; 5   ;     10; 
+Plumas                        ; Pájaros                   ; 1d6     ; 0,1 ;      4; 
+Aceite de Cometa              ; Río                       ; 1d6     ; 0,1 ;     45; 
+Aceite de Cometa              ; Costa                     ; 1d6     ; 0,1 ;     45; 
+Aceite Oscurecedor            ; Bosque                    ; 1d6     ; 0,1 ;     24; 
+Ácido para Grabar             ; Cueva                     ; 1d10    ; 0,1 ;      2; 
+Ácido para Grabar             ; Montaña                   ; 1d10    ; 0,1 ;      2; 
+Cera de Ogro                  ; Cueva                     ; 1d10    ; 0,1 ;     10; 
+Grasa Lubricante              ; Bosque                    ; 1d10    ; 0,1 ;      8; 
+Grasa Lubricante              ; Campo                     ; 1d10    ; 0,1 ;      8; 
+Hierbas para Curtir           ; Campo                     ; 1d10    ; 0,1 ;      3; 
+Hierbas para Curtir           ; Bosque                    ; 1d10    ; 0,1 ;      3; 
+Piedra de Afilar              ; Montaña                   ; 1d6     ; 0,1 ;     32; 
+Piedra de Afilar              ; Cueva                     ; 1d6     ; 0,1 ;     32; 
+Acero                         ; Comprado                  ;         ; 1   ;     48; 
+Acero de Mahakam              ; Comprado                  ;         ; 1   ;    114; 
+Acero de Tretogor             ; Comprado                  ;         ; 1   ;     64; 
+Acero Oscuro                  ; Comprado                  ;         ; 1   ;     82; 
+Arcilla de Río                ; Río                       ; 1d6     ; 1,5 ;      5; 
+Arcilla de Río                ; Costa                     ; 1d6     ; 1,5 ;      5; 
+Dimerita                      ; Comprado                  ;         ; 1   ;    240; 
+Dimerita de Mahakam           ; Comprado                  ;         ; 1   ;    300; 
+Gema                          ; Montaña                   ; 1d6/2   ; 0,1 ;    100; 
+Gema                          ; Bajo tierra               ; 1d6/2   ; 0,1 ;    100; 
+Hierro                        ; Montaña                   ; 1d6     ; 1,5 ;     30; 
+Hierro                        ; Bajo tierra               ; 1d6     ; 1,5 ;     30; 
+Hierro Oscuro                 ; Montaña                   ; 1d6     ; 1,5 ;     52; 
+Hierro Oscuro                 ; Bajo tierra               ; 1d6     ; 1,5 ;     52; 
+Meteorito                     ; Bosque                    ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Campo                     ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Montaña                   ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Costa                     ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Río                       ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Pantano                   ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Ciudad                    ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Montañas Azules           ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Plantación                ; 1d6/2   ; 1   ;     98; 
+Meteorito                     ; Lecho oceánico            ; 1d6/2   ; 1   ;     98; 
+Mineral Brillante             ; Montaña                   ; 1d6/2   ; 1   ;     80; 
+Mineral Brillante             ; Bajo tierra               ; 1d6/2   ; 1   ;     80; 
+Oro                           ; Montaña                   ; 1d6/2   ; 1   ;     85; 
+Oro                           ; Bajo tierra               ; 1d6/2   ; 1   ;     85; 
+Piedra                        ; Bosque                    ; 2d6     ; 2   ;      4; 
+Piedra                        ; Campo                     ; 2d6     ; 2   ;      4; 
+Piedra                        ; Montaña                   ; 2d6     ; 2   ;      4; 
+Piedra                        ; Bajo tierra               ; 2d6     ; 2   ;      4; 
+Piedra                        ; Cueva                     ; 2d6     ; 2   ;      4; 
+Piedra                        ; Costa                     ; 2d6     ; 2   ;      4; 
+Piedra                        ; Río                       ; 2d6     ; 2   ;      4; 
+Piedra                        ; Lecho oceánico            ; 2d6     ; 2   ;      4; 
+Piedra                        ; Pantano                   ; 2d6     ; 2   ;      4; 
+Piedra                        ; Ciudad                    ; 2d6     ; 2   ;      4; 
+Piedra                        ; Montañas Azules           ; 2d6     ; 2   ;      4; 
+Piedra                        ; Plantación                ; 2d6     ; 2   ;      4; 
+Plata                         ; Montaña                   ; 1d6/2   ; 1   ;     72; 
+Plata                         ; Bajo tierra               ; 1d6/2   ; 1   ;     72; 
+Polvo de Zerrikania           ; Montaña                   ; 1d6/2   ; 0,1 ;     30; 
+Polvo de Zerrikania           ; Bajo tierra               ; 1d6/2   ; 0,1 ;     30; 
+Piel de jabalí                ; Jabalí                    ; 1d6/3   ; 2   ;     10; 
+Piel de oso                   ; Oso                       ; 1d6/2   ; 6   ;     30; 
+Piel de pantera               ; Pantera                   ; 1d6/3   ; 3   ;     38; 

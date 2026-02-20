@@ -1,0 +1,28 @@
+services:
+  dropbot:
+    # ── Build ────────────────────────────────────────────────────────────────
+    build:
+      context: .
+      dockerfile: Dockerfile
+      network: host
+    # ── Identity ─────────────────────────────────────────────────────────────
+    container_name: dropbot
+    image: dropbot:latest
+    # ── Restart policy ───────────────────────────────────────────────────────
+    restart: always
+    # ── Network ──────────────────────────────────────────────────────────────
+    # El kernel del NAS no tiene módulos bridge/veth compilados,
+    # así que usamos la red del host directamente.
+    network_mode: host
+    # ── Environment variables ─────────────────────────────────────────────────
+    env_file:
+      - .env
+    # ── Volumes ───────────────────────────────────────────────────────────────
+    volumes:
+      - ./data:/app/data
+    # ── Logging ──────────────────────────────────────────────────────────────
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

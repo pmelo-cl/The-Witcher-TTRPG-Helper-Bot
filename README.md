@@ -1,11 +1,11 @@
-# 🗡️ DropBot — The Witcher TRPG
+# DropBot — The Witcher TRPG
 
 A Discord bot for managing loot drops, crafting recipes, and alchemy for **The Witcher Tabletop RPG**.  
 Automates dice rolling, item lookup, and recipe availability checks directly in Discord.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 dropbot/
@@ -44,7 +44,7 @@ dropbot/
 
 ---
 
-## ⚙️ Setup
+## Setup
 
 ### 1. Prerequisites
 
@@ -117,9 +117,9 @@ python bot.py
 
 ---
 
-## 🤖 Commands
+## Commands
 
-### 🎯 Drops & Exploration
+### Drops & Exploration
 
 | Command | Description |
 |---|---|
@@ -144,7 +144,7 @@ Accepts either a TSV export from the **EQUIPO** spreadsheet tab or a manual comp
 
 ---
 
-### 🧪 Alchemy
+### Alchemy
 
 ```
 /alquimia [archivo: file.tsv] [componentes: "Caparazón: 3, Sangre: 1"]
@@ -154,7 +154,7 @@ Converts your ingredients into their substances, then shows which alchemy recipe
 
 ---
 
-### 📜 Recipes
+### Recipes
 
 | Command | Description |
 |---|---|
@@ -163,7 +163,7 @@ Converts your ingredients into their substances, then shows which alchemy recipe
 
 ---
 
-### ❓ Help
+### Help
 
 ```
 /ayuda
@@ -173,7 +173,7 @@ Displays the full command reference with examples.
 
 ---
 
-## 📤 TSV Inventory Format
+## TSV Inventory Format
 
 The TSV import is designed for a Google Sheets inventory template.
 
@@ -184,7 +184,7 @@ The TSV import is designed for a Google Sheets inventory template.
 
 ---
 
-## 🔢 Dice Notation
+## Dice Notation
 
 | Notation | Meaning |
 |---|---|
@@ -197,7 +197,7 @@ All quantities are multiplied by the enemy's **multiplier** before rolling.
 
 ---
 
-## 🧩 Adding New Commands
+## Adding New Commands
 
 1. Create a new file in `commands/` (e.g. `commands/myfeature.py`)
 2. Define a `register(tree, calculator)` function inside it
@@ -219,7 +219,7 @@ myfeature_cmds.register(self.tree, self.calculator)
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```
 discord.py>=2.3.0
@@ -233,6 +233,6 @@ pip install discord.py python-dotenv
 
 ---
 
-## 📄 License
+## License
 
 MIT — do whatever you want, just don't blame us if the Nekkers still kill you.

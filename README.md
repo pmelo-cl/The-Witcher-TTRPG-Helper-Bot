@@ -35,7 +35,7 @@ dropbot/
 │   ├── text.py                # Normalization, dice parser, TSV parser, input parsers
 │   └── embeds.py              # All Discord embed builders
 │
-└── data/                      # (not included — add your own)
+└── data/
     ├── drops.csv
     ├── runas.csv
     ├── Artesania.csv

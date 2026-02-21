@@ -83,7 +83,28 @@ def build_drops_embed(
             )
             continue
 
-        contenido = _truncate("\n".join(res["resultados"]))
+        # Contenido completo con detalles (peso y precio unitarios)
+        contenido_completo = "\n".join(res["resultados"])
+        max_content_len = 1024 - 6  # 1018 caracteres para el texto (dejamos sitio para los backticks)
+
+        if len(contenido_completo) <= max_content_len:
+            contenido = contenido_completo
+        else:
+            # Generar versión simplificada: solo nombre y cantidad
+            lineas_simplificadas = []
+            for linea in res["resultados"]:
+                # Formato esperado: "- Nombre: cantidad (Peso: ...)"
+                if "(" in linea:
+                    parte_simple = linea.split("(", 1)[0].strip()
+                    lineas_simplificadas.append(parte_simple)
+                else:
+                    lineas_simplificadas.append(linea)  # por si acaso
+            contenido_simple = "\n".join(lineas_simplificadas)
+            # Si aún es muy largo, truncamos igualmente
+            if len(contenido_simple) > max_content_len:
+                contenido_simple = contenido_simple[:max_content_len - 3] + "..."
+            contenido = contenido_simple
+
         titulo = f"🛒  {enemigo}" if es_comprado else f"🎯  {enemigo}  ×{mult}"
         embed.add_field(name=titulo, value=f"```{contenido}```", inline=False)
 

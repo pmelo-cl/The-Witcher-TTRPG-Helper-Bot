@@ -1,238 +1,132 @@
+<div align="center">
+
 # DropBot — The Witcher TRPG
 
-A Discord bot for managing loot drops, crafting recipes, and alchemy for **The Witcher Tabletop RPG**.  
-Automates dice rolling, item lookup, and recipe availability checks directly in Discord.
+**Bot de Discord para gestionar botines, artesanía y alquimia en The Witcher: Tabletop RPG**
 
----
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![discord.py](https://img.shields.io/badge/discord.py-2.x-5865F2?logo=discord&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## Project Structure
+</div>
 
-```
-dropbot/
-├── bot.py                     # Entry point — bot init, command registration, startup
-├── .env                       # Secret tokens (not committed)
-├── requirements.txt
-│
-├── models/
-│   ├── __init__.py
-│   └── items.py               # Data classes: Item, Runa, Receta
-│
-├── calculators/
-│   ├── __init__.py
-│   ├── loader.py              # CSV loaders (drops, runas, artesanía, alquimia)
-│   └── drop_calculator.py     # Core game logic — rolling, recipe matching
-│
-├── commands/
-│   ├── __init__.py
-│   ├── drops.py               # /drops, /enemigos
-│   ├── items.py               # /sustancia, /componente
-│   ├── crafting.py            # /artesania, /alquimia
-│   ├── recipes.py             # /recetas, /receta
-│   └── help.py                # /ayuda
-│
-├── utils/
-│   ├── __init__.py
-│   ├── text.py                # Normalization, dice parser, TSV parser, input parsers
-│   └── embeds.py              # All Discord embed builders
-│
-└── data/
-    ├── drops.csv
-    ├── runas.csv
-    ├── Artesania.csv
-    └── Alquimia.csv
-```
+| | |
+|:--|:--|
+| **Tipo** | Proyecto personal |
+| **Stack** | Python 3.10+ · discord.py ≥ 2.3 · python-dotenv · Docker Compose |
+| **Datos** | CSV con separador `;` en `data/` |
+| **Idioma de los comandos** | Español (`/drops`, `/artesania`, `/alquimia`…) |
 
----
+## Índice
 
-## Setup
+- [Descripción](#descripción)
+- [Instalación](#instalación)
+- [Datos](#archivos-de-datos)
+- [Comandos](#comandos)
+- [Notación de dados](#notación-de-dados)
+- [Docker](#despliegue-con-docker)
+- [Estructura](#estructura-del-proyecto)
+- [Ampliar el bot](#añadir-comandos)
 
-### 1. Prerequisites
+## Descripción
 
-- Python 3.10+
-- A Discord bot application ([Discord Developer Portal](https://discord.com/developers/applications))
+Automatiza dentro de Discord las tiradas de dados, la consulta de objetos y la comprobación de recetas de **The Witcher TRPG**: calcula el botín de uno o varios enemigos, busca de dónde sale cada sustancia alquímica y comprueba qué recetas de artesanía y alquimia puede preparar un jugador con su inventario actual.
 
-### 2. Install dependencies
+## Instalación
+
+Requisitos: Python 3.10+ y una aplicación de bot en el [Discord Developer Portal](https://discord.com/developers/applications).
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Configure environment
-
-Create a `.env` file in the project root:
+Crea un `.env` en la raíz:
 
 ```env
-DISCORD_BOT_TOKEN=your_bot_token_here
-APPLICATION_ID=your_application_id_here
+DISCORD_BOT_TOKEN=tu_token
+APPLICATION_ID=tu_application_id
 ```
-
-### 4. Prepare data files
-
-Place the following CSV files in the **project root** (same level as `bot.py`).  
-All CSVs use **semicolon (`;`)** as delimiter and include a header row.
-
-#### `drops.csv`
-```
-nombre;localizacion;cantidad;peso;precio;sustancia
-Piel de lobo;Lobos;2d6;0.5;15;
-Raíz de mandrágora;Bosque oscuro;1d4;0.1;30;Rebis
-```
-
-| Column | Description |
-|---|---|
-| `nombre` | Item name |
-| `localizacion` | Enemy or location name (use `Comprado` for shop items) |
-| `cantidad` | Fixed number or dice expression (`2d6`, `1d4/2`) |
-| `peso` | Unit weight |
-| `precio` | Unit price in crowns |
-| `sustancia` | Alchemy substance produced (optional) |
-
-#### `runas.csv`
-```
-nombre;peso;precio
-Runa de fuego;0.1;50
-```
-
-#### `Artesania.csv`
-```
-nombre;tiempo;componentes;inversion;precio
-Espada de acero;8;Lingote de acero:2/Cuero:1;100;350
-```
-
-`componentes` format: `ComponentName:qty/ComponentName:qty`
-
-#### `Alquimia.csv`
-```
-nombre;tiempo;sustancias;precio
-Golondrina;1;Rebis:1/Vermis:2;80
-```
-
-`sustancias` format: `SubstanceName:qty/SubstanceName:qty`
-
-### 5. Run the bot
 
 ```bash
 python bot.py
 ```
 
----
+## Archivos de datos
 
-## Commands
+Los CSV viven en `data/`, usan **`;` como separador** e incluyen cabecera.
 
-### Drops & Exploration
+| Archivo | Columnas | Notas |
+|:--|:--|:--|
+| `drops.csv` | `nombre;localizacion;cantidad;peso;precio;sustancia` | `cantidad` admite número fijo o dados (`2d6`, `1d4/2`); `Comprado` marca objetos de tienda |
+| `runas.csv` | `nombre;peso;precio` | |
+| `Artesania.csv` | `nombre;tiempo;componentes;inversion;precio` | `componentes`: `Nombre:cant/Nombre:cant` |
+| `Alquimia.csv` | `nombre;tiempo;sustancias;precio` | `sustancias`: `Nombre:cant/Nombre:cant` |
 
-| Command | Description |
-|---|---|
-| `/drops enemigos:"Lobos:2, Comprado"` | Roll loot for one or more enemies with optional multipliers |
-| `/enemigos` | List all registered enemies and locations |
-| `/componente componente:"Piel" multiplicador:3` | Roll dice for a specific component |
-| `/sustancia sustancia:"Rebis"` | Find all items that yield a given alchemy substance |
+## Comandos
 
-**Drop format:** `Enemy:multiplier` — multiplier is optional (defaults to 1).  
-**Special location:** `Comprado` shows unit weight and price without rolling.
+| Comando | Descripción |
+|:--|:--|
+| `/drops enemigos:"Lobos:2, Comprado"` | Tira el botín de uno o varios enemigos con multiplicador opcional |
+| `/enemigos` | Lista enemigos y localizaciones registrados |
+| `/componente componente:"Piel" multiplicador:3` | Tira dados para un componente concreto |
+| `/sustancia sustancia:"Rebis"` | Objetos que producen una sustancia alquímica |
+| `/artesania [archivo.tsv] [componentes:"Piel de vaca: 2, Hierba: 5"]` | Recetas de artesanía posibles con tu inventario |
+| `/alquimia [archivo.tsv] [componentes:"Caparazón: 3, Sangre: 1"]` | Convierte ingredientes en sustancias y muestra las pociones preparables |
+| `/recetas nombre:"espada"` | Búsqueda parcial de recetas (artesanía y alquimia) |
+| `/receta nombre:"Espada de acero"` | Detalle completo de una receta |
+| `/ayuda` | Referencia de comandos con ejemplos |
 
----
+Formato de `/drops`: `Enemigo:multiplicador` (el multiplicador es opcional y vale 1 por defecto). La localización `Comprado` muestra peso y precio unitarios sin tirar.
 
-### 🛠️ Crafting
+**Importar inventario (TSV).** Pensado para una plantilla de Google Sheets: exporta la pestaña **EQUIPO** como TSV; el bot lee desde la **fila 45**, une las columnas **S–X** (índices 18–23) como nombre del objeto y toma la columna **Y** (índice 24) como cantidad.
 
-```
-/artesania [archivo: file.tsv] [componentes: "Piel de vaca: 2, Hierba: 5"]
-```
+## Notación de dados
 
-Checks which crafting recipes you can make with your current inventory.  
-Accepts either a TSV export from the **EQUIPO** spreadsheet tab or a manual component list.
+| Notación | Significado |
+|:--|:--|
+| `3d6` | Tres dados de seis caras |
+| `4d6/2` | Tira 4d6 y divide el total entre 2 (mínimo 1) |
+| `5` | Cantidad fija |
 
----
+Todas las cantidades se multiplican por el multiplicador del enemigo antes de tirar.
 
-### Alchemy
+## Despliegue con Docker
 
-```
-/alquimia [archivo: file.tsv] [componentes: "Caparazón: 3, Sangre: 1"]
-```
+El repositorio incluye `Dockerfile` (Python 3.13-slim) y `docker-compose.yml` con reinicio automático, logs rotados y `./data` montado como volumen. El *compose* usa la red del host porque el kernel del NAS donde se ejecuta no incluye los módulos `bridge`/`veth`.
 
-Converts your ingredients into their substances, then shows which alchemy recipes you can brew.
-
----
-
-### Recipes
-
-| Command | Description |
-|---|---|
-| `/recetas nombre:"espada"` | Search recipes by partial name (crafting + alchemy) |
-| `/receta nombre:"Espada de acero"` | Show full details of a specific recipe |
-
----
-
-### Help
-
-```
-/ayuda
+```bash
+make build · make up · make logs · make status
+make restart · make rebuild · make shell · make down
+make help      # lista todas las reglas
 ```
 
-Displays the full command reference with examples.
+## Estructura del proyecto
 
----
+```text
+bot.py                  # Punto de entrada: inicialización y registro de comandos
+models/items.py         # Clases de datos: Item, Runa, Receta
+calculators/            # loader.py (CSV) · drop_calculator.py (tiradas y recetas)
+commands/               # drops · items · crafting · recipes · help
+utils/                  # text.py (normalización, dados, TSV) · embeds.py (embeds de Discord)
+data/                   # CSV de datos
+Dockerfile · docker-compose.yml · Makefile · requirements.txt
+```
 
-## TSV Inventory Format
+## Añadir comandos
 
-The TSV import is designed for a Google Sheets inventory template.
-
-- Export the **EQUIPO** tab as TSV (`File → Download → TSV`)
-- The bot reads rows **from line 45 onward**
-- Columns **S–X** (indices 18–23) are joined to form the item name
-- Column **Y** (index 24) is the quantity
-
----
-
-## Dice Notation
-
-| Notation | Meaning |
-|---|---|
-| `3d6` | Roll 3 six-sided dice |
-| `2d8` | Roll 2 eight-sided dice |
-| `4d6/2` | Roll 4d6, divide total by 2 (minimum 1) |
-| `5` | Fixed quantity |
-
-All quantities are multiplied by the enemy's **multiplier** before rolling.
-
----
-
-## Adding New Commands
-
-1. Create a new file in `commands/` (e.g. `commands/myfeature.py`)
-2. Define a `register(tree, calculator)` function inside it
-3. Import and call it in `bot.py` inside `setup_hook`
+1. Crea `commands/mi_comando.py` con una función `register(tree, calculator)`.
+2. Impórtalo y llámalo en `setup_hook` de `bot.py`.
 
 ```python
-# commands/myfeature.py
+# commands/mi_comando.py
 def register(tree, calculator):
-    @tree.command(name="mycommand", description="Does something cool.")
-    async def my_slash(interaction):
+    @tree.command(name="micomando", description="Hace algo útil.")
+    async def mi_slash(interaction):
         ...
 ```
 
-```python
-# bot.py — inside setup_hook
-import commands.myfeature as myfeature_cmds
-myfeature_cmds.register(self.tree, self.calculator)
-```
+## Autoría
 
----
+**Pau Meló Climent** · [@pmelo-cl](https://github.com/pmelo-cl) · [LinkedIn](https://linkedin.com/in/pau-mel%C3%B3-climent-b6b42b254)
 
-## Dependencies
+## Licencia
 
-```
-discord.py>=2.3.0
-python-dotenv>=1.0.0
-```
-
-Install with:
-```bash
-pip install discord.py python-dotenv
-```
-
----
-
-## License
-
-MIT — do whatever you want, just don't blame us if the Nekkers still kill you.
+MIT — ver [LICENSE](LICENSE).
